@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\data\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\data\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\models\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\models\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\controllers\\saledetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\controllers\\saledetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\data\\productdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\data\\productdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\data\\saledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\data\\saledata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\data\\customerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\data\\customerdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|c:\\users\\kct\\desktop\\supermarketsystem\\supermarketapi\\supermarketapi\\supermarketapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6AFDF-2050-4C74-8E58-B026CAC5AA82}|SuperMarketAPI\\SuperMarketAPI.csproj|solutionrelative:supermarketapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SaleDetail.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\SaleDetail.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Data\\SaleDetail.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\SaleDetail.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Data\\SaleDetail.cs",
+              "ViewState": "AgIAAEYAAAAAAACgZsMGwDUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T11:07:51.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SaleDetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\SaleDetailsController.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Controllers\\SaleDetailsController.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\SaleDetailsController.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Controllers\\SaleDetailsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T11:09:02.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductData.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\ProductData.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Data\\ProductData.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\ProductData.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Data\\ProductData.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAAwOIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:00:38.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:24:40.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Controllers\\SalesController.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Controllers\\SalesController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwBQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:56:13.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SaleDetail.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\SaleDetail.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Models\\SaleDetail.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\SaleDetail.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Models\\SaleDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T11:04:20.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SaleData.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\SaleData.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Data\\SaleData.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\SaleData.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Data\\SaleData.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAAwAYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:40:27.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerData.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\CustomerData.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Data\\CustomerData.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Data\\CustomerData.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Data\\CustomerData.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T10:57:53.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\Sale.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Models\\Sale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:47:15.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:48:14.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:22:57.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Models\\Product.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:11:51.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SuperMarketAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\KCT\\Desktop\\SupermarketSystem\\SuperMarketAPI\\SuperMarketAPI\\SuperMarketAPI\\Program.cs",
+              "RelativeToolTip": "SuperMarketAPI\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:58:25.914Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
